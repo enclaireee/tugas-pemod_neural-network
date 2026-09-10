@@ -1,0 +1,7 @@
+# What this project actually uses. Install: pip install -r requirements.txt
+# Exact versions of everything (incl. transitive deps): requirements.lock.txt
+pandas
+matplotlib
+seaborn
+scikit-learn
+notebook
